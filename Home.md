@@ -1,6 +1,7 @@
+***
 ## JSON for AMP
 
-**Description:** Copy the url of the JSON styles generator for AMP to the clipboard. Separate parameters with “ “(space).
+    **Description:** Copy the url of the JSON styles generator for AMP to the clipboard. Separate parameters with “ “(space).
 **Keyword:** jsamp
 **Parameters:**
 
